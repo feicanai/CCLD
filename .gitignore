@@ -1,0 +1,19 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+
+# 数据文件（避免提交原始语料）
+data/raw/*
+!data/raw/.gitkeep
+
+# 日志和临时文件
+*.log
+*.tmp
+.DS_Store
+
+# 配置文件中的敏感信息
+config/secrets.yaml
